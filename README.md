@@ -41,6 +41,26 @@ Desenvolvo software há **20 anos**, passando por agências de marketing, multin
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tiagomaker/zapsim">💬 zapsim</a></h3>
+      <p>Simulador local da <b>WhatsApp Cloud API</b> para devs: webhooks assinados, status de entrega, janela de 24h, UI estilo celular e <i>chaos testing</i>. Um binário Rust só, ou Docker.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+        <img src="https://img.shields.io/badge/axum-0f172a?style=flat-square&logo=rust&logoColor=white" alt="axum">
+        <img src="https://img.shields.io/github/v/release/tiagomaker/zapsim?style=flat-square&label=release&color=a78bfa" alt="release">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tiagomaker/legendaai">🎬 legendaai</a></h3>
+      <p>Legendas animadas palavra por palavra para <b>Shorts, Reels e TikTok</b>, 100% local (Whisper + ffmpeg). Funciona como CLI e como <b>servidor MCP</b> para agentes de IA.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=anthropic&logoColor=white" alt="MCP">
+        <img src="https://img.shields.io/github/v/release/tiagomaker/legendaai?style=flat-square&label=release&color=a78bfa" alt="release">
+      </p>
+    </td>
+  </tr>
 </table>
 
 ## 🧰 Stack
