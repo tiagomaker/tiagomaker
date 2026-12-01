@@ -61,6 +61,18 @@ Desenvolvo software há **20 anos**, passando por agências de marketing, multin
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/tiagomaker/flowkit">🧩 flowkit</a></h3>
+      <p>Toolkit completo para <b>WhatsApp Flows</b>: escreva Flows em TypeScript tipado, valide com ~70 regras antes de subir, teste num <b>preview de celular ao vivo</b>, rode o endpoint com a criptografia resolvida e faça deploy, envio e publicação pelo terminal.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+        <img src="https://img.shields.io/badge/Node.js%2022+-3c873a?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 22+">
+        <img src="https://img.shields.io/badge/WhatsApp%20Flows-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Flows">
+        <img src="https://img.shields.io/github/v/release/tiagomaker/flowkit?style=flat-square&label=release&color=a78bfa" alt="release">
+      </p>
+    </td>
+  </tr>
 </table>
 
 ## 🧰 Stack
