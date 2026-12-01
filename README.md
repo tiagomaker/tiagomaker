@@ -1,31 +1,31 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Tiago Centa — desenvolvedor full-stack: sistemas web, IA e automação" width="100%">
+  <img src="./assets/banner.svg" alt="Tiago Centa — full-stack developer: web systems, AI and automation" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/20%20anos-de%20c%C3%B3digo-22d3ee?style=flat-square&labelColor=0d1430" alt="20 anos de código">
+  <img src="https://img.shields.io/badge/20%20years-of%20code-22d3ee?style=flat-square&labelColor=0d1430" alt="20 years of code">
   <img src="https://img.shields.io/badge/Meta-Tech%20Partner-a78bfa?style=flat-square&logo=meta&logoColor=white&labelColor=0d1430" alt="Meta Tech Partner">
   <img src="https://img.shields.io/badge/WhatsApp-Cloud%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white&labelColor=0d1430" alt="WhatsApp Cloud API">
-  <img src="https://komarev.com/ghpvc/?username=tiagomaker&style=flat-square&color=fb923c&label=visitas" alt="visitas ao perfil">
+  <img src="https://komarev.com/ghpvc/?username=tiagomaker&style=flat-square&color=fb923c&label=profile%20views" alt="profile views">
 </p>
 
-## 👋 Oi, eu sou o Tiago
+## 👋 Hi, I'm Tiago
 
-Desenvolvo software há **20 anos**, passando por agências de marketing, multinacionais e o setor bancário. Hoje construo sistemas web, integrações e automações para empresas, sempre com foco em **performance, segurança e resultado mensurável**.
+I've been building software for **20 years**, across marketing agencies, multinationals and the banking sector. Today I build web systems, integrations and automations for companies, always focused on **performance, security and measurable results**.
 
-- 🛠️ Laravel no dia a dia, TypeScript no front e **Rust** quando a coisa precisa ser rápida e leve
-- 🤖 Trabalho junto com agentes de IA (Claude Code, Codex, Gemini CLI) e crio ferramentas para eles
-- 💬 Tech Partner da Meta: integrações com a **WhatsApp Cloud API** em produção
-- 🎬 Automatizo produção de vídeo: TTS, transcrição, legendas e render programático
-- 🎮 Nas horas vagas, brinco de fazer jogo na Godot
+- 🛠️ Laravel day to day, TypeScript on the front end and **Rust** when things need to be fast and lean
+- 🤖 I work alongside AI agents (Claude Code, Codex, Gemini CLI) and build tools for them
+- 💬 Meta Tech Partner: **WhatsApp Cloud API** integrations running in production
+- 🎬 I automate video production: TTS, transcription, captions and programmatic rendering
+- 🎮 In my spare time, I tinker with game dev in Godot
 
-## 🚀 Projetos em destaque
+## 🚀 Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/tiagomaker/pulso">⚡ Pulso</a></h3>
-      <p>Monitor de desktop para <b>Claude Code, Codex e Gemini CLI</b>: tokens, limites, sessões e aprovações em tempo real. 100% local, sem rede. Windows, Linux e WSL.</p>
+      <p>Desktop monitor for <b>Claude Code, Codex and Gemini CLI</b>: tokens, limits, sessions and approvals in real time. 100% local, no network. Windows, Linux and WSL.</p>
       <p>
         <img src="https://img.shields.io/badge/Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust">
         <img src="https://img.shields.io/badge/Tauri%202-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2">
@@ -33,8 +33,8 @@ Desenvolvo software há **20 anos**, passando por agências de marketing, multin
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/storytold/photocraft/pull/10323">🖼️ PhotoCraft · contribuição</a></h3>
-      <p>Editor de fotos open source escrito do zero em Rust. Contribuí com o suporte a <b>escrita e exportação em raízes UNC do Windows</b> na automação (MCP/CLI), o que destrava o uso a partir do WSL.</p>
+      <h3><a href="https://github.com/storytold/photocraft/pull/10323">🖼️ PhotoCraft · contribution</a></h3>
+      <p>Open-source photo editor written from scratch in Rust. I contributed support for <b>writing and exporting to Windows UNC roots</b> in its automation layer (MCP/CLI), which unlocks using it from WSL.</p>
       <p>
         <img src="https://img.shields.io/badge/PR%20%2310323-merged-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR merged">
         <img src="https://img.shields.io/badge/Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust">
@@ -44,7 +44,7 @@ Desenvolvo software há **20 anos**, passando por agências de marketing, multin
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/tiagomaker/zapsim">💬 zapsim</a></h3>
-      <p>Simulador local da <b>WhatsApp Cloud API</b> para devs: webhooks assinados, status de entrega, janela de 24h, UI estilo celular e <i>chaos testing</i>. Um binário Rust só, ou Docker.</p>
+      <p>Local <b>WhatsApp Cloud API</b> simulator for developers: signed webhooks, delivery statuses, the 24-hour window, a phone-style UI and <i>chaos testing</i>. A single Rust binary, or Docker.</p>
       <p>
         <img src="https://img.shields.io/badge/Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust">
         <img src="https://img.shields.io/badge/axum-0f172a?style=flat-square&logo=rust&logoColor=white" alt="axum">
@@ -53,7 +53,7 @@ Desenvolvo software há **20 anos**, passando por agências de marketing, multin
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/tiagomaker/legendaai">🎬 legendaai</a></h3>
-      <p>Legendas animadas palavra por palavra para <b>Shorts, Reels e TikTok</b>, 100% local (Whisper + ffmpeg). Funciona como CLI e como <b>servidor MCP</b> para agentes de IA.</p>
+      <p>Word-by-word animated captions for <b>Shorts, Reels and TikTok</b>, 100% local (Whisper + ffmpeg). Works as a CLI and as an <b>MCP server</b> for AI agents.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
         <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=anthropic&logoColor=white" alt="MCP">
@@ -64,7 +64,7 @@ Desenvolvo software há **20 anos**, passando por agências de marketing, multin
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/tiagomaker/flowkit">🧩 flowkit</a></h3>
-      <p>Toolkit completo para <b>WhatsApp Flows</b>: escreva Flows em TypeScript tipado, valide com ~70 regras antes de subir, teste num <b>preview de celular ao vivo</b>, rode o endpoint com a criptografia resolvida e faça deploy, envio e publicação pelo terminal.</p>
+      <p>The missing toolkit for <b>WhatsApp Flows</b>: write Flows in typed TypeScript, validate them against ~70 rules before uploading, click through them in a <b>live phone preview</b>, run your data endpoint with encryption handled for you, and deploy, send and publish from the terminal.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
         <img src="https://img.shields.io/badge/Node.js%2022+-3c873a?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 22+">
@@ -100,16 +100,16 @@ Desenvolvo software há **20 anos**, passando por agências de marketing, multin
   <img src="https://img.shields.io/badge/Meta%20Cloud%20API-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Cloud API">
 </p>
 
-## 🐍 Atividade
+## 🐍 Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tiagomaker/tiagomaker/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tiagomaker/tiagomaker/output/snake.svg">
-  <img alt="cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/tiagomaker/tiagomaker/output/snake.svg">
+  <img alt="snake eating the contribution graph" src="https://raw.githubusercontent.com/tiagomaker/tiagomaker/output/snake.svg">
 </picture>
 
 ---
 
 <p align="center">
-  <sub>Construindo coisas úteis, uma linha por vez. ⚡</sub>
+  <sub>Building useful things, one line at a time. ⚡</sub>
 </p>

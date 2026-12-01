@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
   <title id="t">Tiago Centa</title>
-  <desc id="d">Desenvolvedor full-stack: Laravel, TypeScript, Rust, Python, IA e automação.</desc>
+  <desc id="d">Full-stack developer: Laravel, TypeScript, Rust, Python, AI and automation.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070b18"/>
@@ -81,7 +81,7 @@
     <circle class="orb c" cx="160" cy="330" r="200" fill="url(#orbC)"/>
     <rect width="1200" height="340" fill="url(#grid)" mask="url(#gridMask)"/>
 
-    <!-- Linha de pulso (assinatura) -->
+    <!-- Pulse line (signature) -->
     <g transform="translate(640 196)">
       <path d="M0 0 H150 L172 -10 L190 18 L212 -64 L236 50 L258 -22 L276 6 L292 0 H560"
             fill="none" stroke="#22d3ee" stroke-opacity="0.12" stroke-width="2"/>
@@ -90,7 +90,7 @@
       <circle class="dot" cx="212" cy="-64" r="5" fill="#a5f3fc"/>
     </g>
 
-    <!-- Bloco de código decorativo -->
+    <!-- Decorative code block -->
     <g class="mono" font-size="13" fill="#c7d2fe" fill-opacity="0.55" transform="translate(880 44)">
       <text x="0" y="0"><tspan fill="#a78bfa">fn</tspan> <tspan fill="#a5f3fc">ship</tspan>(idea: Idea) -&gt; Product {</text>
       <text x="22" y="20">idea.prototype().test().<tspan fill="#fb923c">deploy</tspan>()</text>
@@ -103,20 +103,20 @@
       <rect class="cursor" x="374" y="70" width="10" height="20" fill="#e2e8f0"/>
     </g>
 
-    <!-- Nome -->
+    <!-- Name -->
     <text class="sans" x="60" y="164" font-size="76" font-weight="800" letter-spacing="-2" fill="url(#name)">Tiago Centa</text>
 
-    <!-- Função -->
-    <text class="sans" x="64" y="206" font-size="24" font-weight="600" fill="#cbd5e1">Desenvolvedor full-stack <tspan fill="#64748b">·</tspan> <tspan fill="#a5f3fc">sistemas web</tspan>, <tspan fill="#c4b5fd">IA</tspan> &amp; <tspan fill="#fdba74">automação</tspan></text>
+    <!-- Role -->
+    <text class="sans" x="64" y="206" font-size="24" font-weight="600" fill="#cbd5e1">Full-stack developer <tspan fill="#64748b">·</tspan> <tspan fill="#a5f3fc">web systems</tspan>, <tspan fill="#c4b5fd">AI</tspan> &amp; <tspan fill="#fdba74">automation</tspan></text>
 
-    <!-- Frases rotativas -->
+    <!-- Rotating taglines -->
     <g class="mono" font-size="16" fill="#94a3b8">
-      <text class="tag t1" x="64" y="242">// construo produtos web que resolvem problema de verdade</text>
-      <text class="tag t2" x="64" y="242">// automatizo tudo que dá pra automatizar (e mais um pouco)</text>
-      <text class="tag t3" x="64" y="242">// crio ferramentas para quem trabalha com agentes de IA</text>
+      <text class="tag t1" x="64" y="242">// building web products that solve real problems</text>
+      <text class="tag t2" x="64" y="242">// automating everything that can be automated (and then some)</text>
+      <text class="tag t3" x="64" y="242">// crafting tools for people who work with AI agents</text>
     </g>
 
-    <!-- Chips de stack -->
+    <!-- Stack chips -->
     <g class="sans" font-size="14" font-weight="600">
       <g transform="translate(64 270)">
         <rect width="96" height="32" rx="16" fill="#ff2d20" fill-opacity="0.14" stroke="#ff2d20" stroke-opacity="0.55"/>
@@ -140,12 +140,12 @@
       </g>
       <g transform="translate(570 270)">
         <rect width="112" height="32" rx="16" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.7"/>
-        <text x="56" y="21" text-anchor="middle" fill="#ddd6fe">Agentes IA</text>
+        <text x="56" y="21" text-anchor="middle" fill="#ddd6fe">AI Agents</text>
       </g>
     </g>
 
-    <!-- Rodapé -->
-    <text class="mono" x="1136" y="314" text-anchor="end" font-size="13" fill="#64748b">20 anos de código · Meta Tech Partner</text>
+    <!-- Footer -->
+    <text class="mono" x="1136" y="314" text-anchor="end" font-size="13" fill="#64748b">20 years of code · Meta Tech Partner</text>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="339" rx="21.5" fill="none" stroke="#8ea2ff" stroke-opacity="0.18"/>
 </svg>
