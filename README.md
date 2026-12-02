@@ -74,7 +74,8 @@ I've been building software for **20 years**, across marketing agencies, multina
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/tiagomaker/lanceaovivo">⚽ Lance ao Vivo</a></h3>
-      <p>Live <b>football play-by-play</b> over WebSockets: a narrator panel and a public match page that update in real time. Imports fixtures, lineups, narration and stats from online sources on its own, with fan polls, <b>goal alerts via Web Push</b> and a live league table.</p>
+      <p>Live <b>football play-by-play</b>: a narrator panel and a public match page that update in real time. Imports fixtures, lineups, narration and stats from online sources on its own, with fan polls, <b>goal alerts via Web Push</b>, a live league table and <b>public channels</b> where anyone can broadcast their own matches.</p>
+      <p>🌐 <a href="https://lanceaovivo.com.br"><b>lanceaovivo.com.br</b></a></p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
         <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
