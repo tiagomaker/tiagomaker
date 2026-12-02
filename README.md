@@ -62,7 +62,7 @@ I've been building software for **20 years**, across marketing agencies, multina
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/tiagomaker/flowkit">🧩 flowkit</a></h3>
       <p>The missing toolkit for <b>WhatsApp Flows</b>: write Flows in typed TypeScript, validate them against ~70 rules before uploading, click through them in a <b>live phone preview</b>, run your data endpoint with encryption handled for you, and deploy, send and publish from the terminal.</p>
       <p>
@@ -70,6 +70,16 @@ I've been building software for **20 years**, across marketing agencies, multina
         <img src="https://img.shields.io/badge/Node.js%2022+-3c873a?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 22+">
         <img src="https://img.shields.io/badge/WhatsApp%20Flows-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Flows">
         <img src="https://img.shields.io/github/v/release/tiagomaker/flowkit?style=flat-square&label=release&color=a78bfa" alt="release">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tiagomaker/lanceaovivo">⚽ Lance ao Vivo</a></h3>
+      <p>Live <b>football play-by-play</b> over WebSockets: a narrator panel and a public match page that update in real time. Imports fixtures, lineups, narration and stats from online sources on its own, with fan polls, <b>goal alerts via Web Push</b> and a live league table.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
+        <img src="https://img.shields.io/badge/Reverb-WebSockets-ff2d20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" alt="Laravel Reverb">
+        <img src="https://img.shields.io/github/license/tiagomaker/lanceaovivo?style=flat-square&color=a78bfa" alt="license">
       </p>
     </td>
   </tr>
