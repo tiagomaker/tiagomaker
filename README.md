@@ -25,7 +25,7 @@ I've been building software for **20 years**, across marketing agencies, multina
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/tiagomaker/pulso">⚡ Pulso</a></h3>
-      <p>Desktop monitor for <b>Claude Code, Codex and Gemini CLI</b>: tokens, limits, sessions and approvals in real time. 100% local, no network. Windows, Linux and WSL.</p>
+      <p>Desktop monitor for <b>Claude Code, Codex and Gemini CLI</b>: tokens, limits, sessions and approvals in real time. 100% local, no network. Windows, macOS, Linux and WSL.</p>
       <p>
         <img src="https://img.shields.io/badge/Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust">
         <img src="https://img.shields.io/badge/Tauri%202-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2">
@@ -81,6 +81,27 @@ I've been building software for **20 years**, across marketing agencies, multina
         <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
         <img src="https://img.shields.io/badge/Reverb-WebSockets-ff2d20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" alt="Laravel Reverb">
         <img src="https://img.shields.io/github/license/tiagomaker/lanceaovivo?style=flat-square&color=a78bfa" alt="license">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tiagomaker/wakeline">🧭 wakeline</a></h3>
+      <p>Coding agents never find out what happened to their code. wakeline reads the <b>fixes and reverts of AI-written code</b> in git history and brings the lessons back to <b>Claude Code and Codex</b> when they work on the same files.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=anthropic&logoColor=white" alt="MCP">
+        <img src="https://img.shields.io/github/v/release/tiagomaker/wakeline?style=flat-square&label=release&color=a78bfa" alt="release">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tiagomaker/ancora">⚓ Ancora</a></h3>
+      <p>Answers <b>anchored to your own documents</b>: upload catalogs, manuals or policies and ask in plain language. Hybrid search, live ingestion progress and an API for WhatsApp bots and support tools. If the documents don't have the answer, it says so.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+        <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+        <img src="https://img.shields.io/github/license/tiagomaker/ancora?style=flat-square&color=a78bfa" alt="license">
       </p>
     </td>
   </tr>
